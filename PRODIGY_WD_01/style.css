@@ -1,0 +1,168 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  scroll-behavior: smooth;
+  line-height: 1.6;
+  background-color: #f4f4f4;
+}
+
+
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: linear-gradient(90deg, #0077be, #00c6ff);
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: rgb(232, 239, 234);
+  z-index: 1000;
+  transition: 0.3s;
+}
+
+header.scrolled {
+  background: #003f63;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: bold;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+nav ul li a:hover {
+  background: #f4bee0;
+  color: #003f63;
+}
+
+
+section {
+  padding: 100px 20px;
+  text-align: center;
+  scroll-margin-top: 100px;
+  margin: 50px 60px;
+  border-radius: 20px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+
+.hero {
+  background: url('cafe.jpeg')
+    center center/cover no-repeat;
+  color: white;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 20px;
+  border-radius: 20px;
+  margin: 50px 60px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+.hero h1 {
+  font-size: 3.5rem;
+  margin-bottom: 10px;
+  font-style: italic;
+}
+
+.hero p {
+  font-style: italic;
+  font-size: 1.3rem;
+  margin-top: 10px;
+  font-weight: 500;
+  border-radius: 10px;
+}
+
+
+.favourites {
+  background: #c1e2fa;
+}
+
+.menu {
+  background: #f7e3c2;
+}
+
+.about {
+  background: #ddcaf9;
+}
+
+.contact {
+  background: #e1f6ca;
+}
+
+
+.menu-items {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.menu-items .item {
+  background: #fff;
+  padding: 15px;
+  border-radius: 15px;
+  width: 220px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s;
+  text-align: center;
+}
+
+.menu-items .item img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.menu-items .item:hover {
+  transform: scale(1.05);
+  background-color: #c3f7c4;
+}
+
+/* === ABOUT DETAILS === */
+.about p {
+  margin: 10px auto;
+  max-width: 600px;
+  color: #333;
+}
+
+.contact-details {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 20px;
+}
+
+.contact-details li {
+  margin: 8px 0;
+  color: #444;
+}
+
+.contact-details a {
+  color: #0077cc;
+  text-decoration: underline;
+}
